@@ -63,5 +63,3 @@ You go to github ( https://github.com/Gotowka/mydbm/tree/main )
 *\** - If you need some rawdat using custom mods v3 you will find them [here](https://github.com/Gotowka/mydbm/tree/v3/rawdata)
 
 *\** - Custom [modifications](https://github.com/Gotowka/mydbm/tree/v2/actions) which are from v2 which are not in v3 modifications also work on this version
-
-Translated with www.DeepL.com/Translator (free version)
