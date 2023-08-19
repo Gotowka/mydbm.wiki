@@ -1,9 +1,7 @@
-# PL
-
+## Instalacja-PL:
 *Trzeba pamiętać ze wersja jest nieoficialna.*
 *Wersja jest stale aktualizowana i naprawiana, jeśli spotkasz jakiś błąd zgłoś go*
 
-## Instalacja:
 Wchodzisz na githuba ( https://github.com/Gotowka/mydbm/tree/v3 )
 - Wyłącz DBM
 - Klikasz code -> download zip
@@ -31,12 +29,10 @@ Wchodzisz na githuba ( https://github.com/Gotowka/mydbm/tree/main )
 
 *\** - Custom [modyfikacje](https://github.com/Gotowka/mydbm/tree/v2/actions) które są z v2 których nie ma w modyfikacjach v3 też działają na tej wersji
 
-# ENG
-
+## Installation-ENG:
 *It is necessary to remember that the version is unofficial.*
 *The version is constantly being updated and fixed, if you encounter any bug report it*.
 
-## Installation:
 You go to github ( https://github.com/Gotowka/mydbm/tree/v3 )
 - Turn off DBM
 - You click code -> download zip
