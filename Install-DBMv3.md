@@ -16,7 +16,7 @@ Wchodzisz na githuba ( https://github.com/Gotowka/mydbm/tree/v3 )
 - Wchodzisz w folder bota
 - Zamieniasz tam plik (pobrany-zip>folder>bot.js i ten plik wrzucasz tam ^)
 - Wchodzisz w folder bota
-- Na pasku lokalizacji usuwasz wszystko i wpisujesz cmd(enter) -> w cmd `npm i discord.js@14.11.0` (gdy chcesz korzystać jeszcze z muzyki: `npm i discord-player@6.6.1 ytdl-core@latest`
+- Na pasku lokalizacji usuwasz wszystko i wpisujesz cmd(enter) -> w cmd `npm i discord.js@14.13.0` (gdy chcesz korzystać jeszcze z muzyki: `npm i discord-player@6.6.1 ytdl-core@latest`
 - Wchodzisz w folder BOT (steam\steamapps\common\Discord Bot Maker\resources\app\bot)
 - Zamieniasz tam plik (pobrany-zip>folder>bot.js i ten plik wrzucasz tam ^)
 
@@ -47,7 +47,7 @@ You go to github ( https://github.com/Gotowka/mydbm/tree/v3 )
 - You go into the bot folder
 - You replace the file there (downloaded-zip>folder>bot.js and this file you put there ^)
 - You go into the bot folder
-- In the location bar you delete everything and type cmd(enter) -> in cmd `npm and discord.js@14.11.0` (when you want to use music: `npm and discord-player@6.6.1 ytdl-core@latest`
+- In the location bar you delete everything and type cmd(enter) -> in cmd `npm and discord.js@14.13.0` (when you want to use music: `npm and discord-player@6.6.1 ytdl-core@latest`
 - You go into the BOT folder (steam\steamapps\common\Discord Bot Maker\resources\app\bot).
 - You replace the file there (downloaded-zip>folder>bot.js and that file you put there ^)
 
